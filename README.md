@@ -3,8 +3,8 @@
 <table>
   <tr>
     <th align="center" width="33%">Focusmate hours</th>
-    <th align="center" width="33%">Meditation minutes</th>
-    <th align="center" width="33%">Meaningful tasks finished</th>
+    <th align="center" width="33%">Meditation (minutes)</th>
+    <th align="center" width="33%">Meaningful tasks</th>
   </tr>
   <tr>
     <td align="center"><a href="https://www.beeminder.com/mettavector/focus-mate"><img src="https://www.beeminder.com/mettavector/focus-mate.png" alt="Focusmate hours" width="100%" /></a></td>
