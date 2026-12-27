@@ -22,5 +22,5 @@
     <img src="https://raw.githubusercontent.com/mettavector/mettavector/t3-activity/activity.svg" width="100%" alt="T3 Code token activity over the last 90 complete UTC days, with relative daily volume and streaks" />
   </a>
   <br />
-  <sub>Darker to lighter blue shows increasing daily token volume recorded locally by T3 Code.</sub>
+  <sub>Darker to lighter blue shows increasing daily token volume recorded locally by T3 Code. · <a href="https://github.com/mettavector/agent-activity-card">Generate your own card</a></sub>
 </p>
