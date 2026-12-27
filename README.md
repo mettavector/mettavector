@@ -19,8 +19,8 @@
 
 <p align="center">
   <a href="https://github.com/pingdotgg/t3code/blob/main/docs/user/usage.md">
-    <img src="https://raw.githubusercontent.com/mettavector/mettavector/t3-activity/activity.svg" width="100%" alt="T3 Code token activity over the last 90 complete UTC days, including relative daily volume, streaks, provider and model shares, and cached input percentage" />
+    <img src="https://raw.githubusercontent.com/mettavector/mettavector/t3-activity/activity.svg" width="100%" alt="T3 Code token activity over the last 90 complete UTC days, with relative daily volume and streaks" />
   </a>
   <br />
-  <sub>90 days of local coding agent activity recorded by T3 Code. Token shares include cached input.</sub>
+  <sub>Darker to lighter blue shows increasing daily token volume recorded locally by T3 Code.</sub>
 </p>
