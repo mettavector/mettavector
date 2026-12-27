@@ -12,3 +12,7 @@
     <td align="center"><a href="https://www.beeminder.com/mettavector/finish"><img src="https://www.beeminder.com/mettavector/finish.png" alt="Meaningful tasks finished" width="100%" /></a></td>
   </tr>
 </table>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=mettavector&theme=transparent&hide_border=true&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=adbac7&dates=adbac7&currStreakNum=adbac7&sideNums=adbac7" alt="GitHub contributions, current streak and longest streak for mettavector" height="165" />
+</p>
