@@ -16,3 +16,11 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=mettavector&theme=transparent&hide_border=true&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=adbac7&dates=adbac7&currStreakNum=adbac7&sideNums=adbac7" alt="GitHub contributions, current streak and longest streak for mettavector" height="165" />
 </p>
+
+<p align="center">
+  <a href="https://github.com/pingdotgg/t3code/blob/main/docs/user/usage.md">
+    <img src="https://raw.githubusercontent.com/mettavector/mettavector/t3-activity/activity.svg" width="100%" alt="T3 Code token activity over the last 90 complete UTC days, including relative daily volume, streaks, provider and model shares, and cached input percentage" />
+  </a>
+  <br />
+  <sub>90 days of local coding agent activity recorded by T3 Code. Token shares include cached input.</sub>
+</p>
