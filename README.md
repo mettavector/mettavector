@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/pingdotgg/t3code/blob/main/docs/user/usage.md">
+  <a href="https://github.com/pingdotgg/t3code">
     <img src="https://raw.githubusercontent.com/mettavector/mettavector/t3-activity/activity.svg" width="100%" alt="T3 Code token activity over the last 90 complete UTC days, with relative daily volume and streaks" />
   </a>
   <br />
