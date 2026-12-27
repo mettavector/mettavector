@@ -18,5 +18,5 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/mettavector/t3-activity-card"><img src="https://raw.githubusercontent.com/mettavector/mettavector/refs/heads/t3-activity/activity.svg?v=blue-link" width="100%" align="middle" alt="T3 Activity Card repository — T3 Code token activity over the last 90 complete UTC days, with relative daily volume and streaks" /></a>
+  <a href="https://github.com/mettavector/t3-activity-card"><img src="https://raw.githubusercontent.com/mettavector/mettavector/t3-activity/activity.svg?v=blue-link" width="100%" align="middle" alt="T3 Activity Card repository — T3 Code token activity over the last 90 complete UTC days, with relative daily volume and streaks" /></a>
 </p>
